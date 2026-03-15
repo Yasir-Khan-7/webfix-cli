@@ -1,0 +1,50 @@
+{
+  "name": "webfix-cli",
+  "version": "1.0.0",
+  "description": "AI-powered CLI for website analysis, SEO audits, performance checks, and code fixes",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "webfix": "./bin/webfix.js",
+    "wf": "./bin/webfix.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "cli",
+    "seo",
+    "performance",
+    "accessibility",
+    "web-analyzer",
+    "ai",
+    "ollama",
+    "openrouter",
+    "groq",
+    "screenshot",
+    "audit"
+  ],
+  "author": "Yasir Khan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yasir-khan-7/webfix-cli.git"
+  },
+  "homepage": "https://github.com/yasir-khan-7/webfix-cli#readme",
+  "bugs": {
+    "url": "https://github.com/yasir-khan-7/webfix-cli/issues"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chrome-remote-interface": "^0.33.0",
+    "commander": "^12.1.0",
+    "conf": "^13.0.1",
+    "inquirer": "^9.2.23",
+    "ora": "^8.0.1",
+    "puppeteer-core": "^22.6.0",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
